@@ -1,4 +1,4 @@
-# A Tale of Two Kitchens - Cooking with Agents.
+# A Tale of Two Kitchens II - Cooking with Agents.
 
 
 It's been a while since [A tale of two Kitchens](https://dev.to/ldrscke/a-tale-of-two-kitchens-hypermodernizing-your-python-code-base-3jnh).
@@ -10,6 +10,8 @@ TL;DR: Yes, but the tooling has changed and new tools have emerged.
 Deterministic tools are now more valuable than ever to prevent our code becoming an unmaintainable mess of slop.
 
 ## Linting
+
+Possibly agents do not care as much as humans when it comes to consistent formatting and style, but at the end of the day, we still have to read and understand the code.
 
 Ruff has become the all-in-one goto linter for most use cases.
 It replaced tools like [isort](https://pycqa.github.io/isort/), [black](https://github.com/psf/black), [flake8](https://flake8.pycqa.org/en/latest/) and dozens of [flake8 plugins](https://github.com/DmytroLitvinov/awesome-flake8-extensions), and (to a lesser extend) specialized tools like [pyupgrade](https://github.com/asottile/pyupgrade) or [bandit](https://github.com/PyCQA/bandit).
@@ -172,7 +174,7 @@ With the `L` of [SOLID](https://www.digitalocean.com/community/conceptual-articl
 - **D** – Dependency Inversion Principle: High-level and low-level modules should depend on abstractions rather than concrete implementations.
 
 These are more abstract and hard to encode as rules that can be enforced.
-Algorithms that can discover when your codebase degrades have been around for a long time.
+Algorithms that can give us hints and discover when your codebase degrades have been around for a long time.
 
 - McCabe’s Cyclomatic Complexity, Halstead Complexity Measures, and Cognitive Complexity are used to detect complex code
 - LCOM4 (Lack of Cohesion of Methods) measures whether a single Python class is doing too many unrelated jobs.
